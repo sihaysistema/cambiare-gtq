@@ -6,7 +6,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "income",
+ "icon": "coins",
  "idx": 0,
  "label": "Cambiare",
  "links": [
@@ -65,7 +65,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-11-16 00:00:00.000000",
+ "modified": "2026-12-21 21:05:00.000000",
  "modified_by": "Administrator",
  "module": "Cambiare GTQ",
  "name": "Cambiare",
@@ -79,6 +79,18 @@
   },
   {
    "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "Sales User"
+  },
+  {
+   "role": "Purchase User"
   }
  ],
  "sequence_id": 33.0,

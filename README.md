@@ -126,6 +126,20 @@ Rates are sourced from Banco de Guatemala, Precyos, and Bisq. Thank you to all t
 
 Configuration Cambiare → **Query Frequency** (`Hourly`, `Daily`, `Weekly`, `Monthly`) selects which scheduled job fetches today's Banguat rates and then refreshes Bitcoin. The Bitcoin window is the last 14 days, extended back through the first day still missing after the bundled Precyos series. **Disable Queries** turns the jobs off. USD is always fetched from Banguat. Extra currencies are the rows under Available Currencies. Live Banguat calls keep filling dates after the bundled file.
 
+## Desk navigation
+
+On Frappe / ERPNext v16 the app ships a standard `Dock` and a standard `Sidebar`. `bench migrate` imports both. No site setting is required.
+
+The dock mounts on ERPNext (`mount_on`: `erpnext`), so the Cambiare icon is appended to the ERPNext left rail. The icon opens the **Cambiare GTQ** sidebar:
+
+- Home → Cambiare workspace
+- Currency Exchange GTQ
+- Currency Converter
+- Cheques → Batch Check Print, Cambiare Cheque Print Set
+- Setup → Configuration Cambiare
+
+Sidebar rows follow each document's role permissions. The Cambiare workspace is open to Administrator, System Manager, Accounts Manager, Accounts User, Sales User and Purchase User, which are the roles that can already read Cambiare documents.
+
 ## Language
 
 Labels, field names, options and messages are English. Spanish is in `cambiare_gtq/translations/es.csv`. Cheque amounts in words stay in Spanish because a Guatemalan cheque is written in Spanish.
