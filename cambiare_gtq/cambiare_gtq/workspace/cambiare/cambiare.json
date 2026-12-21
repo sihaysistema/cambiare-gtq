@@ -6,7 +6,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "income",
+ "icon": "coins",
  "idx": 0,
  "label": "Cambiare",
  "links": [
@@ -79,6 +79,18 @@
   },
   {
    "role": "System Manager"
+  },
+  {
+   "role": "Accounts Manager"
+  },
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "Sales User"
+  },
+  {
+   "role": "Purchase User"
   }
  ],
  "sequence_id": 33.0,
